@@ -1,5 +1,15 @@
 # Lab 01 - Security Audit
 
+> [!IMPORTANT]
+> **Read the Stakeholder Summary (PDF)**
+>
+>  <a href="./Stakeholder-Summary.pdf">
+>  <img src="./screenshots/stakeholder-summary-cover.png" width="500" alt="Stakeholder Summary cover">
+>  </a>
+>
+> A 9-page, plain English report written for leadership and non-technical stakeholders. It turns the checklist findings below into risks, wins, and prioritized next steps.
+
+
 ## Objective
 Conduct an internal security audit for a fictional company (Botium Toys) by assessing existing controls, identifying compliance gaps, and making remediation recommendations based on the NIST CSF.
 
