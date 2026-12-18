@@ -26,6 +26,20 @@ All lab work was performed in controlled environments provided by the Google Cyb
 
 ---
 
+## 🔬 Labs & Projects
+
+| Lab / Project | Course | Topic | Status | Folder |
+|---------------|--------|-------|--------|--------|
+| Security Audit — Botium Toys | Course 2 | Risk assessment, controls & compliance | ✅ Completed | [📁 labs/security-audit](./labs/security-audit/) |
+| Network Traffic Analysis | Course 3 | Wireshark, packet capture | ✅ Completed | [📁 labs/network-traffic-analysis](./labs/network-traffic-analysis/) |
+| Linux File Permissions | Course 4 | chmod, user management | ✅ Completed | [📁 labs/linux-permissions](./labs/linux-permissions/) |
+| SQL Security Filters | Course 4 | Querying & filtering logs | ✅ Completed | [📁 labs/sql-filters](./labs/sql-filters/) |
+| Vulnerability Assessment | Course 5 | NIST framework, risk scoring | ✅ Completed | [📁 labs/vulnerability-assessment](./labs/vulnerability-assessment/) |
+| Incident Handler's Journal | Course 6 | Detection & response documentation | ✅ Completed | [📁 labs/incident-handlers-journal](./labs/incident-handlers-journal/) |
+| Python File Parser | Course 7 | Automating log analysis | ✅ Completed | [📁 labs/python-file-parser](./labs/python-file-parser/) |
+
+---
+
 ## 📚 Course Progress
 
 | # | Course | Status | Certificate |
@@ -39,22 +53,6 @@ All lab work was performed in controlled environments provided by the Google Cyb
 | 7 | Automate Cybersecurity Tasks with Python | ✅ Completed | [📄 PDF](./certificates/Automate-Cybersecurity-Tasks-with-Python.pdf) | 
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | ✅ Completed | [📄 PDF](./certificates/Put-it-to-Work-Prepare-for-Cybersecurity-Jobs.pdf) |
 | 9 | Accelerate Your Job Search with AI | ✅ Completed | [📄 PDF](./certificates/Accelerate-Your-Job-Search-with-AI.pdf) |
-
-
----
-
-## 🔬 Labs & Projects
-
-| Lab / Project | Course | Topic | Status | Folder |
-|---------------|--------|-------|--------|--------|
-| Security Audit — Botium Toys | Course 2 | Risk assessment, controls & compliance | ✅ Completed | [📁 labs/security-audit](./labs/security-audit/) |
-| Network Traffic Analysis | Course 3 | Wireshark, packet capture | ✅ Completed | [📁 labs/network-traffic-analysis](./labs/network-traffic-analysis/) |
-| Linux File Permissions | Course 4 | chmod, user management | ✅ Completed | [📁 labs/linux-permissions](./labs/linux-permissions/) |
-| SQL Security Filters | Course 4 | Querying & filtering logs | ✅ Completed | [📁 labs/sql-filters](./labs/sql-filters/) |
-| Vulnerability Assessment | Course 5 | NIST framework, risk scoring | ✅ Completed | [📁 labs/vulnerability-assessment](./labs/vulnerability-assessment/) |
-| Incident Handler's Journal | Course 6 | Detection & response documentation | ✅ Completed | [📁 labs/incident-handlers-journal](./labs/incident-handlers-journal/) |
-| Python File Parser | Course 7 | Automating log analysis | ✅ Completed | [📁 labs/python-file-parser](./labs/python-file-parser/) |
-
 
 ---
 
